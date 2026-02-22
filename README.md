@@ -30,6 +30,12 @@ As páginas internas possuem fundo azul espacial com símbolos sutis relacionado
 
 Não é necessário servidor ou build: é um projeto 100% estático.
 
+### Versão publicada (GitHub Pages)
+
+Após ativar o GitHub Pages para este repositório, o site ficará disponível em:
+
+- `https://sundargopaldas.github.io/Corpos-Celestes/`
+
 ### Personalização
 
 Alguns pontos pensados para serem fáceis de ajustar:
@@ -41,4 +47,3 @@ Alguns pontos pensados para serem fáceis de ajustar:
 ### Licença
 
 Projeto de uso pessoal do autor dos atendimentos. Ajuste, reutilize e adapte com cuidado ao contexto do seu trabalho.
-
