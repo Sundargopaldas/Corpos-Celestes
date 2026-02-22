@@ -5,130 +5,205 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Corpos Celestes</title>
+  <meta name="description"
+    content="Corpos Celestes - Astrologia Védica, Astrologia Kármica e Quiromancia para autoconhecimento e orientação.">
   <link rel="stylesheet" href="./BS.css/bootstrap.min.css">
   <link rel="stylesheet" href="style.css">
 </head>
+  
+<body>
 
-<body class="vh-100" style="background-color: cadetblue;">
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg fixed-top navbar-dark">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <img class="logo" src="./img/corpos celestiais.png" alt="Corpos Celestes">
+          <span class="brand-text">Corpos Celestes</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+          aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="Ast-Vedica.html">Astrologia Védica</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="Ast-Karmic.html">Astrologia Kármica</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="Quir.html">Quiromancia</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
 
-  <section id="home">
-    <div class="container-fluid">
-      <div class="row">
-        <div class="col-sm-12 col-md-12">
-          <nav class="navbar navbar-dark navbar-expand-lg bg-dark">
-            <div class="container-fluid">
-              <a class="navbar-brand" href="#">
-                <img class="logo" src="./img/corpos celestiais.png" alt="">
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6 mb-4 mb-lg-0">
+            <span class="hero-badge">Astrologia &amp; Autoconhecimento</span>
+            <h1 class="hero-title">Um olhar profundo para a sua jornada</h1>
+            <p class="hero-subtitle">
+              Atendimentos em Astrologia Védica, Astrologia Kármica e Quiromancia para trazer clareza,
+              direção e acolhimento em cada ciclo da sua vida.
+            </p>
+            <ul class="hero-list">
+              <li>Mapas personalizados com foco em prática e espiritualidade.</li>
+              <li>Leituras que integram tradição, sensibilidade e experiência.</li>
+              <li>Orientações para decisões importantes, relações e propósito de vida.</li>
+            </ul>
+            <div class="hero-actions">
+              <a href="https://wa.me/5512996177941?text=Bem+vindo%21" class="btn btn-primary">
+                Agendar uma sessão
               </a>
-              <button class="button navbar-toggler shadow-none" type="button" data-bs-toggle="collapse"
-                data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
-                aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-              </button>
-
-              <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav">
-                  <li class="nav-item">
-                    <a class="nav-link active" aria-current="page" href="#home">HOME</a>
-                  </li>
-                  <li class="nav-item">
-                    <a class="nav-link" href="Ast-Vedica.html">ASTROLOGIA VÉDICA</a>
-                  </li>
-                  <li class="nav-item">
-                    <a class="nav-link" href="Ast-Karmic.html">ASTROLOGIA KARMICA</a>
-                  </li>
-                  <li class="nav-item">
-                    <a class="nav-link" href="Quir.html">QUIROMANCIA</a>
-                  </li>
-                </ul>
-              </div>
+              <a href="#servicos" class="hero-secondary-link">
+                Conhecer os atendimentos
+              </a>
             </div>
-          </nav>
-          <div id="carouselExampleAutoplaying" class="carousel slide  carousel-fade" data-bs-ride="carousel">
-            <div class="carousel-inner">
-              <div class="carousel-item active">
-                <img src=" ./img/img com logo-100.jpg" class="img-fluid  d-block w-100 object-fit:cover" alt="img-1" >
-                  
+          </div>
+          <div class="col-lg-6">
+            <div class="hero-image-wrapper">
+              <img src="./img/img com logo-100.jpg" class="img-fluid"
+                alt="Mapa astral e representação de corpos celestes">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicos" class="services-section">
+      <div class="container">
+        <div class="row justify-content-center text-center">
+          <div class="col-lg-8">
+            <h2 class="services-title">Atendimentos</h2>
+            <p class="services-subtitle">
+              Escolha o caminho que mais conversa com o seu momento atual. Cada sessão é conduzida com
+              respeito à sua história, ao seu tempo e à sabedoria das tradições.
+            </p>
+          </div>
+        </div>
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-icon">V</div>
+            <span class="service-tag">Astrologia Védica</span>
+            <h3>Mapa védico completo</h3>
+            <p>
+              Leitura profunda do mapa sideral, ciclos planetários e tendências importantes da sua jornada
+              para decisões com mais consciência.
+            </p>
+            <a href="Ast-Vedica.html" class="service-link">Ver detalhes</a>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">K</div>
+            <span class="service-tag">Astrologia Kármica</span>
+            <h3>Karma e propósito</h3>
+            <p>
+              Encontro focado em padrões repetitivos, aprendizados de alma e missão desta encarnação,
+              integrando passado, presente e futuro.
+            </p>
+            <a href="Ast-Karmic.html" class="service-link">Ver detalhes</a>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">Q</div>
+            <span class="service-tag">Quiromancia</span>
+            <h3>Leitura das mãos</h3>
+            <p>
+              Interpretação das linhas e sinais das mãos como espelho simbólico de talentos, desafios e
+              possibilidades de transformação.
+            </p>
+            <a href="Quir.html" class="service-link">Ver detalhes</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6 mb-4 mb-lg-0">
+            <h2 class="about-title">Sobre o trabalho</h2>
+            <p class="about-text">
+              Cada mapa, cada mão e cada história são únicos. O foco do trabalho é traduzir símbolos em
+              linguagem acessível, acolhendo dúvidas e trazendo perspectivas que possam ser aplicadas no
+              dia a dia.
+            </p>
+            <p class="about-text">
+              A proposta é unir técnica, tradição e intuição para construir um espaço seguro de escuta e
+              reflexão, honrando tanto a dimensão espiritual quanto a realidade prática de quem consulta.
+            </p>
+          </div>
+          <div class="col-lg-6">
+            <div class="about-card">
+              <h3>Como funciona uma sessão</h3>
+              <ul class="about-list">
+                <li>Encontro online ou presencial, com horário reservado exclusivamente para você.</li>
+                <li>Tempo dedicado para perguntas, esclarecimentos e orientações práticas.</li>
+                <li>Possibilidade de gravação ou anotações para você revisitar depois.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div class="container">
+        <div class="row justify-content-center text-center">
+          <div class="col-lg-8">
+            <h2 class="cta-title">Pronto para olhar para o céu e para dentro?</h2>
+            <p class="cta-text">
+              Envie uma mensagem e conte um pouco do que você está vivendo. Juntos, podemos olhar para o
+              mapa, para as mãos e para os símbolos que cercam este momento.
+            </p>
+            <a href="https://wa.me/5512996177941?text=Bem+vindo%21" class="btn btn-primary">
+              Falar pelo WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="row justify-content-center text-center">
+          <div class="col-lg-10">
+            <p class="text mb-0">
+              ENTRE EM CONTATO CONOSCO <br>
+              E TIRE SUAS DÚVIDAS. <br>
+              QUEREMOS TE ESCLARECER <br>
+              OS MAIS DIVERSOS PONTOS <br>
+              SOBRE ASTROLOGIA E QUIROMANCIA.
+            </p>
+            <div class="d-flex flex-column align-items-center gap-3 mt-3">
+              <div class="d-grid gap-2 col-12 col-md-6 mx-auto">
+                <a href="https://wa.me/5512996177941?text=Bem+vindo%21">
+                  <button class="btn btn-primary" type="button">Marque uma sessão</button>
+                </a>
               </div>
-              <div class="carousel-item">
-                <img src="./img/corpos Celestes-img-4-100.jpg" class="img-fluid  d-block w-100 object-fit:cover"alt="img-2" >
-                  
-              </div>
-              <div class="carousel-item">
-                <img src="./img/img 1-100.jpg" class="img-fluid  d-block w-100 object-fit:cover " alt="img-3">
-                  
-              </div>
-              <div class="carousel-item">
-                <img src="./img/img-100.jpg" class="img-fluid  d-block w-100 object-fit:cover" alt="4">
-                  
+              <div class="logo-redes">
+                <i><img src="./img/facebook_2175193.png" alt="Facebook" style="width: 40px;"></i>
+                <i><img src="./img/icons8-telegram-96.png" alt="Telegram" style="width: 40px;"></i>
+                <i><img src="./img/icons8-whatsapp-50.png" alt="WhatsApp" style="width: 40px;"></i>
+                <i><img src="./img/instagram_1384015.png" alt="Instagram" style="width: 40px;"></i>
+                <i><img src="./img/icons8-tik-tok-50.png" alt="TikTok" style="width: 40px;"></i>
               </div>
             </div>
           </div>
-          <article class="instruction">
-            <img src="./img/instrution-100.jpg" class="img-fluid  d-block w-100 object-fit:contain" alt="5">
-          </article>
-
-          <div class="container-fluid">
-            <div class="row">
-              <div class="col-sm-md-12 col-sm-12-md-12">
-
-                <footer class="footer">
-                  <p class="text">
-                    ENTRE EM CONTATO CONOSCO <br>
-                    E TIRE SUAS DUVIDAS. <br>
-                    QUEREMOS TE ESCLARECER <br>
-                    OS MAIS DIVERSOS PONTOS <br>
-                    SOBRE ASTROLOGIA E QUIROMANCIA.
-                  </p>
-                  <div class="d-grid gap-2 col-6 mx-auto">
-
-                    <a href="https://wa.me/5512996177941?text=Bem+vindo%21">><button class="btn btn-primary"
-                        type="button">MARQUE UMA SESSÃO</button></a>
-                  </div>
-
-                  <div class="logo-redes">
-                    <i><img src="./img/facebook_2175193.png" alt="" style="width: 40px;"></i>
-                    <i><img src="./img/icons8-telegram-96.png" alt="" style="width: 40px;"></i>
-                    <i><img src="./img/icons8-whatsapp-50.png" alt="" style="width: 40px;"></i>
-                    <i><img src="./img/instagram_1384015.png" alt="" style="width: 40px;"></i>
-                    <i><img src="./img/icons8-tik-tok-50.png" alt="" style="width: 40px;"></i>
-
-
-                  </div><br><br><br>
-
-
-
-
-
-                </footer>
-
-
-
-              </div>
-            </div>
-          </div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-  </section>
-
-
+        </div>
+      </div>
+    </footer>
+  </main>
 
   <script src="./BS.js/bootstrap.bundle.min.js"></script>
   <script src="scripty.js"></script>
-
 
 </body>
 
